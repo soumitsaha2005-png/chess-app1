@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Predicate Logic Builder</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Simple predicate logic practice game" />
+</head>
+<body>
+  <div class="container">
+    <h1>Predicate Logic Builder</h1>
+    <div id="score" class="score">Score: 0 / 0</div>
+
+    <div id="card" class="card">
+      <div id="sentence" class="sentence">Loading question...</div>
+      <input id="answer" class="answer" placeholder="Enter predicate logic expression" autocomplete="off">
+      <div class="controls">
+        <button id="checkBtn" class="btn primary">Check Answer</button>
+        <button id="skipBtn" class="btn">Skip</button>
+      </div>
+      <div id="feedback" class="feedback"></div>
+    </div>
+
+    <div id="final" class="final hidden">
+      <h2>Quiz Complete</h2>
+      <div id="finalScore" class="final-score"></div>
+      <button id="restartBtn" class="btn primary">Play Again</button>
+    </div>
+
+    <footer class="footer">Designed for "Representing Facts in Predicate Logic" (Unit 4)</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
